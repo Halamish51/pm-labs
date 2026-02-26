@@ -9,7 +9,7 @@ Labs for an AI coding agents course for PMs.
 - [Lab 3 — Custom Agent: Weekly Stakeholder Update](docs/Lab3/README.md)
 - [Lab 4 — Competitive Intelligence Deck Builder](docs/Lab4/README.md)
 
-## About
+## About trainning on API
 
 Interactive labs for PMs to learn AI coding agents (prompting, context, custom agents, PM use cases). Lab 1 covers environment setup and spec-driven development.
 
